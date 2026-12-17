@@ -9,3 +9,12 @@
 2025-01-05 15:37:54.957867: Process Complete
 2025-01-05 15:37:54.958872: Process Complete
 2025-01-05 15:37:54.958872: Process Complete
+2026-12-17 22:56:11.466620: Preliminaries complete. Initiating ETL process
+2026-12-17 23:07:24.588324: Preliminaries complete. Initiating ETL process
+2026-12-17 23:07:29.382371: Data extraction complete. Initiating Transformation process
+2026-12-17 23:07:29.532418: Data transformation complete. Initiating Loading process
+2026-12-17 23:07:29.577552: Data saved to CSV file
+2026-12-17 23:07:33.620865: Data loaded to Database as a table, Executing queries
+2026-12-17 23:07:33.633283: Process Complete
+2026-12-17 23:07:33.641213: Process Complete
+2026-12-17 23:07:33.648818: Process Complete
